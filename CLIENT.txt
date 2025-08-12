@@ -1,0 +1,10 @@
+CL-0001|Jerxel|Cab|samdaskmda|05431203921|asdasdwqd@gmail.vom
+CL-0002|qdwqd|asdasdsa|aisndqwindwq|3123123123|qweqwew@gmail.com
+CL-0003|Jay|Cab|San Miguel|09584672039|jaycab@gmail.com
+CL-0004|Jerxel|Cabillon|San Carlos|0968123485|jerxelcabillon@gmail.com
+CL-0005|Jerxel|Cabillon|San Carlos|0879532128|jerxelcabillon@gmail.com
+CL-0006|Jerxel|Cabillon|San Carlos|08791231234|jerxelcabillon@gmail.com
+CL-0007|Jerxel|Cabillon|San Carlos|09876541234|jerxelcabillon@gmail.com
+CL-0008|Jerxel|Cab|San Miguel|09871234567|jerxelcab@gmail.com
+CL-0009|Jaques|Cabillon|San Carlos|09876543211|jaquescabillon@gmail.com
+CL-0010|Jerxel|Cabillon|San Carlos|09871234567|jerxelcabillon@gmail.com
